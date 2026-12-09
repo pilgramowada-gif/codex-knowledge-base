@@ -1,8 +1,20 @@
 {
   "schema_version": 1,
   "description": "Curated technical intelligence for Codex",
-  "last_updated": null,
-  "entries": [],
-  "sync_status": "not_connected",
-  "notes": "Scheduled ChatGPT reports are not automatically transferred to GitHub."
+  "last_updated": "2026-12-09",
+  "entries": [
+    {
+      "date": "2026-12-09",
+      "path": "daily-intel/2026-12-09.md",
+      "x_verified_posts": 0,
+      "github_supplemental_items": 2,
+      "verification": "limited",
+      "sources": [
+        "https://github.com/openai/codex/issues/66392",
+        "https://github.com/openai/codex/issues/66378"
+      ]
+    }
+  ],
+  "sync_status": "manual_verified_write",
+  "notes": "This manual write succeeded; scheduled end-to-end GitHub sync remains unverified."
 }
