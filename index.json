@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "description": "Curated technical intelligence for Codex",
+  "last_updated": null,
+  "entries": [],
+  "sync_status": "not_connected",
+  "notes": "Scheduled ChatGPT reports are not automatically transferred to GitHub."
+}
